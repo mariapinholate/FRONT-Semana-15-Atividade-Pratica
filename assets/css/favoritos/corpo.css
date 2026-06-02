@@ -1,0 +1,19 @@
+body {
+    background: rgb(237, 234, 237);
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    padding: 20px;
+}
+
+main h2 {
+    margin-bottom: 8px;
+}
+
+#nenhum-favorito {
+    display: none;
+    color: #888;
+    margin-top: 12px;
+}

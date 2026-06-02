@@ -16,26 +16,31 @@ h1{
 }
 
 #product-list {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
 }
+
 
 
 .card {
   background: rgb(220, 211, 220);
   border-radius: 10px;
-  padding: 10px;
+  padding: 15px;
   text-align: center;
-
+  width: 300px;
 }
 .card img {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  height: 300px;
+  object-fit: contain;
   border-radius: 8px;
   display: block;
+  background: white;
+  padding: 10px;
+  box-sizing: border-box;
 }
 
 
@@ -47,3 +52,108 @@ button {
 
 }
 
+
+
+.top-header {
+  background: rgb(25, 25, 25);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #fff;
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.menu-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#menu-nome {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+#menu-favoritos {
+  color: #fff;
+  text-decoration: none;
+  display: none;
+}
+
+#menu-login {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+#menu-logout {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #aaa;
+  padding: 4px 12px;
+  border-radius: 6px;
+  display: none;
+}
+
+/* FILTROS */
+
+.filtros {
+  padding: 16px 20px;
+  background: #f5f5f5;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#search,
+#category {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+@media (max-width: 768px) {
+
+  #product-list {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  header div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  input,select,button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+.top-header{
+  background: rgb(25,25,25);
+  padding: 12px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+.menu-area a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-area a:hover {
+    opacity: 0.8;
+}

@@ -1,0 +1,108 @@
+body {
+    background: rgb(237, 234, 237);
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+
+header {
+    background: rgb(25, 25, 25);
+    padding: 15px 25px;
+}
+.header-inner {
+    width: 100%;
+}
+
+.btn-back {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.btn-back:hover {
+    background: white;
+    color: rgb(25, 25, 25);
+}
+
+
+
+main {
+    padding: 30px 20px;
+}
+
+#product-details {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: rgb(220, 211, 220);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+
+
+#product-details h1,
+#product-details h2 {
+    color: rgb(25, 25, 25);
+    margin-top: 0;
+}
+
+
+
+#product-details p {
+    line-height: 1.6;
+    color: rgb(60, 60, 60);
+}
+
+
+
+#product-details a,#product-details button {
+    display: inline-block;
+    text-decoration: none;
+    background: rgb(25, 25, 25);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#product-details a:hover,
+#product-details button:hover {
+    opacity: 0.9;
+}
+
+
+
+.loading {
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 40px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 15px;
+    }
+
+    #product-details {
+        padding: 20px;
+    }
+
+    #product-details img {
+        max-width: 100%;
+    }
+
+    .btn-back {
+        display: inline-block;
+        width: auto;
+    }
+}

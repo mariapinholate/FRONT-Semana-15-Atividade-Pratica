@@ -4,22 +4,52 @@
   <meta charset="UTF-8">
   <title>Mini Ecommerce</title>
   <link rel="stylesheet" href="./assets/css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-  <h1>Mini Ecommerce </h1>
-  <p> <a href="graficos.html">Ver Gráficos</a> </p>
 
-  <div>
-    <input type="text" id="search" placeholder="Buscar produto...">
+  <header class="top-header">
+    <h1 class="logo">🛒 Mini Ecommerce</h1>
+
+    <div class="menu-area">
+      <span id="menu-nome"></span>
+
+      <a href="favoritos.html" id="menu-favoritos">
+       ❤️ Favoritos
+      </a>
+
+      <a href="graficos.html">
+        📊 Gráficos
+      </a>
+
+      <a href="./login.html" id="menu-login">
+        Entrar
+      </a>
+
+      <a href="#" id="menu-logout">
+        Sair
+      </a>
+    </div>
+  </header>
+
+  <div class="filtros">
+    <input
+      type="text"
+      id="search"
+      placeholder="Buscar produto..."
+    >
+
     <select id="category">
       <option value="Todas">Todas</option>
     </select>
 
-    <button id="btnRender">Renderizar</button>
+    <button id="btnRender">
+      Limpar filtros
+    </button>
   </div>
+
   <div id="product-list"></div>
 
-  
   <script src="./assets/js/app.js"></script>
 
 </body>

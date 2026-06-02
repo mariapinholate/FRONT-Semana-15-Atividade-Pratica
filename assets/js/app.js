@@ -5,8 +5,7 @@ const data = {
       nome: "iphone 17 Pro Max",
       preco: 7000,
       categoria: "Celulares",
-      imagem: "data:image/jpeg;base64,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",
-      descricao: "Lançamento mais esperado de todos",
+      imagem: "https://cdn.dsmcdn.com/mnresize/420/620/ty1745/product/media/images/prod/PIM/20250911/08/9a60e248-f75d-4c40-87ee-c7e0f06912fd/1_org_zoom.jpg" ,
       conteudo: "O iPhone 17 chega com o chip A19 Bionic, câmera de 50MP, tela ProMotion 120Hz e bateria com duração de até 28 horas. Design em titânio aeroespacial com carregamento sem fio de 30W.",
       marca: "Apple",
       garantia: "1 ano",
@@ -100,9 +99,56 @@ const data = {
 }
 
 
+
+function getFavoritosKey(userId) {
+  return "favoritos_" + userId
+}
+
+function getFavoritos(userId) {
+  return JSON.parse(localStorage.getItem(getFavoritosKey(userId))) || []
+}
+
+function salvarFavoritos(userId, lista) {
+  localStorage.setItem(getFavoritosKey(userId), JSON.stringify(lista))
+}
+
+function toggleFavorito(userId, produtoId) {
+  const lista = getFavoritos(userId)
+  const idx = lista.indexOf(produtoId)
+  if (idx === -1) lista.push(produtoId)
+  else lista.splice(idx, 1)
+  salvarFavoritos(userId, lista)
+  return lista.includes(produtoId)
+}
+
+
 function formatPrice(preco) {
   return "R$ " + preco.toFixed(2)
 }
+
+
+const usuarioCorrente = JSON.parse(sessionStorage.getItem("usuarioCorrente"))
+
+const menuLogin = document.getElementById("menu-login")
+const menuLogout = document.getElementById("menu-logout")
+const menuNome = document.getElementById("menu-nome")
+const menuFavoritos = document.getElementById("menu-favoritos")
+
+if (usuarioCorrente) {
+  if (menuLogin) menuLogin.style.display = "none"
+  if (menuLogout) menuLogout.style.display = "inline-block"
+  if (menuFavoritos) menuFavoritos.style.display = "inline-block"
+  if (menuNome) menuNome.textContent = "Olá, " + usuarioCorrente.nome
+}
+
+if (menuLogout) {
+  menuLogout.addEventListener("click", (e) => {
+    e.preventDefault()
+    sessionStorage.removeItem("usuarioCorrente")
+    window.location.reload()
+  })
+}
+
 
 
 const productList = document.getElementById("product-list")
@@ -117,13 +163,26 @@ if (productList) {
     card.classList.add("card")
     card.setAttribute("data-id", produto.id)
 
+    
+    const jafav = usuarioCorrente
+      ? getFavoritos(usuarioCorrente.id).includes(produto.id)
+      : false
+
+    const icone = jafav ? "❤️" : "🤍"
+
     card.innerHTML = `
       <h3>${produto.nome}</h3>
-      <img src="${produto.imagem}" style="width:100%; height:330px; object-fit:cover;">
+      <img src="${produto.imagem}" style="width:100%; height:220px; object-fit:cover;">
       <p>${formatPrice(produto.preco)}</p>
       <p>${produto.categoria}</p>
-      <button class="btn-details">Ver detalhes</button>
-      <button class="btn-highlight">Destacar</button>
+      <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn-details">Ver detalhes</button>
+        <button class="btn-highlight">Destacar</button>
+        <button class="btn-favorito" data-id="${produto.id}" title="Favoritar"
+          style="font-size:1.2rem; background:none; border:none; cursor:pointer;">
+          ${icone}
+        </button>
+      </div>
     `
 
     card.querySelector(".btn-details").addEventListener("click", () => {
@@ -140,8 +199,7 @@ if (productList) {
   function renderProducts(listaProdutos) {
     productList.innerHTML = ""
     listaProdutos.forEach(produto => {
-      const card = createProductCard(produto)
-      productList.appendChild(card)
+      productList.appendChild(createProductCard(produto))
     })
   }
 
@@ -176,6 +234,22 @@ if (productList) {
     category.value = "Todas"
     renderProducts(data.produtos)
   })
+
+  
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".btn-favorito")
+    if (!btn) return
+
+    if (!usuarioCorrente) {
+      alert("Você precisa estar logado para favoritar produtos!")
+      window.location.href = "./login.html"
+      return
+    }
+
+    const id = parseInt(btn.dataset.id)
+    const agora = toggleFavorito(usuarioCorrente.id, id)
+    btn.textContent = agora ? "❤️" : "🤍"
+  })
 }
 
 
@@ -185,7 +259,6 @@ const productDetails = document.getElementById("product-details")
 if (productDetails) {
   const params = new URLSearchParams(window.location.search)
   const id = parseInt(params.get("id"))
-
   const produto = data.produtos.find(p => p.id === id)
 
   if (!produto) {
